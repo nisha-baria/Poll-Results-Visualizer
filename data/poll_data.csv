@@ -1,0 +1,21 @@
+Respondent_ID,Age_Group,Preferred_Tech,Satisfaction_Score,Feedback
+1,18-24,Python,5,Great
+2,25-34,Java,4,Good
+3,35-44,JavaScript,3,Needs improvement
+4,45+,Rust,5,Excellent
+5,18-24,Python,2,Average
+6,25-34,Java,5,Great
+7,35-44,JavaScript,4,Good
+8,45+,Rust,3,Needs improvement
+9,18-24,Python,5,Excellent
+10,25-34,Java,2,Average
+11,35-44,JavaScript,5,Great
+12,45+,Rust,4,Good
+13,18-24,Python,3,Needs improvement
+14,25-34,Java,5,Excellent
+15,35-44,JavaScript,2,Average
+16,45+,Rust,5,Great
+17,18-24,Python,4,Good
+18,25-34,Java,3,Needs improvement
+19,35-44,JavaScript,5,Excellent
+20,45+,Rust,2,Average
